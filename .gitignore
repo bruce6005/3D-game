@@ -1,0 +1,43 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+DerivedData/
+Recordings/
+*.pidb
+*.booproj
+*.sln
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.tmp
+*.svd
+*.pdb
+*.mdb
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Crash / profiler
+sysinfo.txt
+
+# Addressables
+Library/com.unity.addressables/
+
+# Rider / JetBrains
+*.suo
+*.sln.iml
